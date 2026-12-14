@@ -24,12 +24,12 @@ Built from Mynth's client work. MIT licensed. Python standard library only. No p
 
 Claude Code:
 ```
-/plugin marketplace add wearemynth/geo-skills
+/plugin marketplace add Mynth-se/geo-skills
 /plugin install mynth-geo-skills@mynth
 ```
 Then ask: `run a GEO audit for yourbrand.com`
 
-Other agents (Cursor, Codex and others that read Agent Skills): `npx skills add wearemynth/geo-skills`, or copy folders from `skills/` into your agent's skills folder. Every skill folder is self-contained.
+Other agents (Cursor, Codex and others that read Agent Skills): `npx skills add Mynth-se/geo-skills`, or copy folders from `skills/` into your agent's skills folder. Every skill folder is self-contained.
 
 Requires Python 3.9+. Nothing to pip install.
 
