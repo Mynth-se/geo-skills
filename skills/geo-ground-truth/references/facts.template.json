@@ -1,0 +1,152 @@
+{
+  "brand": {
+    "name": "",
+    "aliases": [
+      ""
+    ],
+    "domain": "",
+    "other_domains": [
+      ""
+    ],
+    "market": "",
+    "language": ""
+  },
+  "category": {
+    "label": "",
+    "promise": "",
+    "platform_categories": [
+      ""
+    ]
+  },
+  "descriptions": {
+    "one_line": "",
+    "short": "",
+    "medium": "",
+    "long": ""
+  },
+  "company": {
+    "legal_name": "",
+    "org_number": "",
+    "founded": "",
+    "hq": "",
+    "employees": "",
+    "founders": [
+      ""
+    ],
+    "funding": ""
+  },
+  "facts": [
+    {
+      "id": "",
+      "text": "",
+      "source": ""
+    }
+  ],
+  "approved_names": {
+    "customers": [
+      ""
+    ],
+    "partners": [
+      ""
+    ]
+  },
+  "names_not_cleared": [
+    ""
+  ],
+  "banned_claims": [
+    {
+      "id": "C1",
+      "rule": "No superlatives",
+      "patterns": [
+        "\\bmarket[- ]leading\\b",
+        "\\bthe only\\b",
+        "\\bworld'?s (?:first|largest|best)\\b",
+        "\\bindustry[- ]first\\b"
+      ],
+      "instead": "Describe what it does and let the facts carry it."
+    }
+  ],
+  "outdated_facts": [
+    {
+      "id": "O1",
+      "pattern": "",
+      "wrong": "",
+      "correct": "",
+      "fact_id": ""
+    }
+  ],
+  "competitors": [
+    {
+      "name": "",
+      "aliases": [
+        ""
+      ],
+      "domain": ""
+    }
+  ],
+  "buyer_questions": [
+    ""
+  ],
+  "products": [
+    {
+      "name": "",
+      "type": "",
+      "description": "",
+      "url": "",
+      "category": ""
+    }
+  ],
+  "people": [
+    {
+      "name": "",
+      "role": "",
+      "url": "",
+      "same_as": [
+        ""
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "name": "",
+      "definition": ""
+    }
+  ],
+  "same_as": [
+    ""
+  ],
+  "profiles": [
+    {
+      "platform": "",
+      "url": "",
+      "type": ""
+    }
+  ],
+  "platform_notes": [
+    ""
+  ],
+  "approvals": {
+    "owner": "",
+    "no_approval_needed": "",
+    "needs_approval": [
+      ""
+    ]
+  },
+  "_help": "Fill every field you can. Leave a field empty rather than guessing. See SKILL.md for what each field is for.",
+  "segments": [
+    ""
+  ],
+  "markets": [
+    ""
+  ],
+  "pricing": [
+    {
+      "plan": "",
+      "price": "",
+      "currency": "",
+      "period": ""
+    }
+  ],
+  "dev_jobs": [],
+  "dev_languages": []
+}

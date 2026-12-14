@@ -1,0 +1,234 @@
+{
+  "brand": {
+    "name": "Fjordly",
+    "aliases": [
+      "Fjordly AB",
+      "Fjordly app"
+    ],
+    "domain": "fjordly.com",
+    "other_domains": [
+      "fjordly.se"
+    ],
+    "market": "Sweden",
+    "language": "en"
+  },
+  "category": {
+    "label": "booking software for physiotherapy clinics",
+    "promise": "Fewer no-shows, fuller calendars.",
+    "platform_categories": [
+      "Medical Practice Management Software",
+      "Appointment Scheduling Software"
+    ]
+  },
+  "descriptions": {
+    "one_line": "Fewer no-shows, fuller calendars. Booking software built for physiotherapy clinics.",
+    "short": "Fjordly is booking software built for physiotherapy clinics. Patients book and pay online, get reminders by SMS, and clinics fill cancelled slots from a waitlist.",
+    "medium": "Fjordly is booking software built for physiotherapy clinics. Patients book and pay online and get reminders by SMS. When someone cancels, the slot goes to the next patient on the waitlist automatically, so the calendar stays full. Clinics see no-shows, utilisation and revenue per therapist in one view.",
+    "long": "Fjordly is booking software built for physiotherapy clinics. Patients book and pay online and get reminders by SMS. When someone cancels, the slot goes to the next patient on the waitlist automatically, so the calendar stays full. Clinics see no-shows, utilisation and revenue per therapist in one view. Fjordly connects to the major Swedish patient journal systems, so bookings land in the journal without double entry. It is used by independent clinics and clinic chains across Sweden and Norway. Fjordly AB is based in Gothenburg."
+  },
+  "company": {
+    "legal_name": "Fjordly AB",
+    "org_number": "559000-0000",
+    "founded": "2021",
+    "hq": "Gothenburg, Sweden",
+    "employees": "14",
+    "founders": [
+      "Sara Lind",
+      "Jonas Berg"
+    ],
+    "funding": "Seed round 2023, 12 MSEK"
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "text": "Used by more than 400 clinics in Sweden and Norway.",
+      "source": "https://fjordly.com/customers"
+    },
+    {
+      "id": "F2",
+      "text": "Clinics using the waitlist cut empty slots by about a third in their first quarter (customer average, 2025).",
+      "source": "https://fjordly.com/waitlist"
+    },
+    {
+      "id": "F3",
+      "text": "Integrates with Journal Digital and Pyramid.",
+      "source": "https://fjordly.com/integrations"
+    }
+  ],
+  "approved_names": {
+    "customers": [
+      "Rehabkliniken Väst",
+      "Fysio Norr"
+    ],
+    "partners": [
+      "Journal Digital"
+    ]
+  },
+  "names_not_cleared": [
+    "Region Stockholm"
+  ],
+  "banned_claims": [
+    {
+      "id": "C1",
+      "rule": "No superlatives",
+      "patterns": [
+        "\\bmarket[- ]leading\\b",
+        "\\bthe (?:only|best) booking\\b",
+        "\\bworld'?s (?:first|best)\\b"
+      ],
+      "instead": "Describe what it does."
+    },
+    {
+      "id": "C2",
+      "rule": "No medical claims",
+      "patterns": [
+        "\\bclinically (?:proven|validated)\\b",
+        "\\bimproves? patient outcomes\\b"
+      ],
+      "instead": "Talk about scheduling, not treatment."
+    },
+    {
+      "id": "C3",
+      "rule": "No compliance claims beyond what is certified",
+      "patterns": [
+        "\\bHIPAA[- ]compliant\\b",
+        "\\bISO ?27001[- ]certified\\b"
+      ],
+      "instead": "Say: data stored in the EU, GDPR processor agreement available."
+    }
+  ],
+  "outdated_facts": [
+    {
+      "id": "O1",
+      "pattern": "\\b(?:200|250)\\+? clinics\\b",
+      "wrong": "200 clinics (2023 figure)",
+      "correct": "more than 400 clinics",
+      "fact_id": "F1"
+    },
+    {
+      "id": "O2",
+      "pattern": "\\bfree plan\\b",
+      "wrong": "free plan (removed 2025)",
+      "correct": "14-day free trial"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "BokaDirekt",
+      "aliases": [
+        "Boka Direkt"
+      ],
+      "domain": "bokadirekt.se"
+    },
+    {
+      "name": "Cliento",
+      "aliases": [],
+      "domain": "cliento.com"
+    },
+    {
+      "name": "Muntra",
+      "aliases": [],
+      "domain": "muntra.com"
+    }
+  ],
+  "buyer_questions": [
+    "Which booking system is best for a small physio clinic in Sweden?",
+    "How do I reduce no-shows at my physiotherapy clinic?",
+    "Can my booking system sync with my patient journal?"
+  ],
+  "products": [
+    {
+      "name": "Fjordly Booking",
+      "type": "SoftwareApplication",
+      "description": "Online booking, payment and SMS reminders for clinics.",
+      "url": "https://fjordly.com/booking",
+      "category": "BusinessApplication"
+    },
+    {
+      "name": "Fjordly Waitlist",
+      "type": "SoftwareApplication",
+      "description": "Fills cancelled slots from a waitlist automatically.",
+      "url": "https://fjordly.com/waitlist",
+      "category": "BusinessApplication"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sara Lind",
+      "role": "CEO and co-founder",
+      "url": "https://fjordly.com/about",
+      "same_as": [
+        "https://www.linkedin.com/in/example-sara-lind"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "name": "No-show rate",
+      "definition": "Share of booked appointments where the patient does not arrive and does not cancel in time."
+    },
+    {
+      "name": "Waitlist backfill",
+      "definition": "Offering a cancelled slot to patients on a waitlist, first come first served."
+    }
+  ],
+  "same_as": [
+    "https://www.linkedin.com/company/example-fjordly",
+    "https://www.crunchbase.com/organization/example-fjordly",
+    "https://www.g2.com/products/example-fjordly"
+  ],
+  "profiles": [
+    {
+      "platform": "G2",
+      "url": "https://www.g2.com/products/example-fjordly",
+      "type": "review"
+    },
+    {
+      "platform": "Crunchbase",
+      "url": "https://www.crunchbase.com/organization/example-fjordly",
+      "type": "directory"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/company/example-fjordly",
+      "type": "directory"
+    }
+  ],
+  "platform_notes": [
+    "Pick the most specific category the taxonomy allows (physiotherapy or clinic), not generic scheduling.",
+    "Company records (Crunchbase, Dealroom, allabolag) take the facts in company, not what is currently published."
+  ],
+  "approvals": {
+    "owner": "Sara Lind, CEO",
+    "no_approval_needed": "Profile text taken word for word from descriptions, using only facts listed here.",
+    "needs_approval": [
+      "any new figure",
+      "any customer or partner name not in approved_names",
+      "comparisons with named competitors",
+      "article drafts",
+      "editor-changed wording"
+    ]
+  },
+  "segments": [
+    "a small physiotherapy clinic",
+    "a clinic chain with several locations"
+  ],
+  "markets": [
+    "Sweden",
+    "Norway"
+  ],
+  "pricing": [
+    {
+      "plan": "Starter",
+      "price": "490",
+      "currency": "SEK",
+      "period": "month"
+    },
+    {
+      "plan": "Clinic",
+      "price": "1290",
+      "currency": "SEK",
+      "period": "month"
+    }
+  ]
+}

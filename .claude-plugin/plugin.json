@@ -1,0 +1,9 @@
+{
+  "name": "mynth-geo-skills",
+  "version": "1.0.0",
+  "description": "22 GEO (generative engine optimization, AEO) skills from Mynth: a one-command AI search audit plus the ongoing work. Get a brand named, recommended and described correctly in ChatGPT, Gemini, Perplexity, Claude, Copilot and Google AI Overviews. Tested scripts, standard library only.",
+  "author": { "name": "Mynth AB", "url": "https://mynth.se" },
+  "homepage": "https://mynth.se",
+  "license": "MIT",
+  "keywords": ["geo", "aeo", "ai-search", "generative-engine-optimization", "seo", "chatgpt", "perplexity", "llms-txt", "schema"]
+}

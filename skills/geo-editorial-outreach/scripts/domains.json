@@ -1,0 +1,41 @@
+{
+  "_comment": "Domain classes used to sort sources cited in AI answers. Match is on the registrable domain or any subdomain. Extend freely.",
+  "directory": [
+    "crunchbase.com", "dealroom.co", "tracxn.com", "cbinsights.com", "craft.co", "f6s.com",
+    "pitchbook.com", "owler.com", "zoominfo.com", "apollo.io", "rocketreach.co", "linkedin.com",
+    "wikidata.org", "wikipedia.org", "producthunt.com", "saasworthy.com", "softwareworld.co",
+    "saasbrowser.com", "seedtable.com", "startupintros.com", "techjockey.com", "netzerocompare.com",
+    "netzeroinsights.com", "allabolag.se", "hitta.se", "eniro.se", "ratsit.se", "bolagsfakta.se",
+    "proff.se", "merinfo.se", "yelp.com", "bbb.org", "yellowpages.com", "clutch.co", "goodfirms.co",
+    "sortlist.com", "designrush.com", "alternativeto.net", "slashdot.org", "sourceforge.net",
+    "theresanaiforthat.com", "futurepedia.io", "toolify.ai"
+  ],
+  "review": [
+    "g2.com", "capterra.com", "getapp.com", "softwareadvice.com", "gartner.com", "trustradius.com",
+    "trustpilot.com", "featuredcustomers.com", "reviews.io", "sitejabber.com", "glassdoor.com",
+    "reco.se", "prisjakt.nu", "pricerunner.se", "pricerunner.com", "tripadvisor.com",
+    "tripadvisor.se", "google.com/maps", "scam-detector.com", "trustburn.com"
+  ],
+  "ugc": [
+    "reddit.com", "quora.com", "youtube.com", "youtu.be", "medium.com", "substack.com",
+    "news.ycombinator.com", "stackexchange.com", "stackoverflow.com", "x.com", "twitter.com",
+    "facebook.com", "instagram.com", "tiktok.com", "flashback.org", "familjeliv.se",
+    "discord.com", "github.com", "dev.to", "hashnode.com", "indiehackers.com"
+  ],
+  "reference": [
+    "nature.com", "sciencedirect.com", "arxiv.org", "springer.com", "nih.gov", "who.int",
+    "oecd.org", "europa.eu", "eur-lex.europa.eu", "gov.uk", "regeringen.se", "riksdagen.se",
+    "verksamt.se", "skatteverket.se", "1177.se", "iso.org", "ghgprotocol.org", "mckinsey.com",
+    "statista.com", "hbr.org", "forbes.com", "investopedia.com", "britannica.com"
+  ],
+  "editorial_hints": [
+    "news", "magazine", "mag", "journal", "times", "post", "tribune", "insider", "daily", "weekly",
+    "review", "today", "dive", "navigator", "grocer", "breakit", "di.se", "svd.se", "dn.se",
+    "expressen.se", "aftonbladet.se", "gp.se", "techcrunch.com", "theverge.com", "wired.com",
+    "zdnet.com", "venturebeat.com", "computersweden", "idg.se", "resume.se", "dagensmedia.se"
+  ],
+  "listicle_hints": [
+    "best", "top-", "top10", "vs", "versus", "alternatives", "alternative", "compare", "comparison",
+    "basta", "bästa", "jamfor", "jämför", "ranking", "review", "reviews", "tools", "software"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mynth",
+  "owner": { "name": "Mynth AB", "url": "https://mynth.se" },
+  "plugins": [
+    {
+      "name": "mynth-geo-skills",
+      "source": "./",
+      "description": "22 GEO and AEO skills from Mynth: one-command AI search audit, measurement, wrong-claim tracing, profiles, outreach, content and honest reporting."
+    }
+  ]
+}
